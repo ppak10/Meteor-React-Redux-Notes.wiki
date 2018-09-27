@@ -1,1 +1,1 @@
-Documentation: [Meteor](https://www.meteor.com)-[React](https://reactjs.org)-[Redux](https://redux.js.org)-[Note](https://github.com/ppak10/Meteor-React-Redux-Notes)
+Documentation: [Meteor](https://www.meteor.com)-[React](https://reactjs.org)-[Redux](https://redux.js.org)-[Notes](https://github.com/ppak10/Meteor-React-Redux-Notes)
