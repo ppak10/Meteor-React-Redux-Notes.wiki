@@ -1,4 +1,4 @@
-# Installing Redux Pacakages
+# Installing Redux Packages
 To install Redux and related packages cd into simple-todo directory in the Meteor-React-Redux-Notes directory and type in the command:
 ```
 meteor npm install --save redux react-redux
